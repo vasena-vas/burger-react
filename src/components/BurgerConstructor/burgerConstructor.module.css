@@ -1,0 +1,38 @@
+.section {
+    max-width: 600px;
+    padding: 40px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    min-height: 500px;
+}
+.burgerMain {
+    max-height: 300px;
+    overflow: hidden;
+}
+.scroll {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 8px;
+}
+.item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.amount{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 40px;
+    margin-top: 20px;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}

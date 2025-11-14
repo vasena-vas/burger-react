@@ -1,0 +1,10 @@
+.app {
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 0;
+}

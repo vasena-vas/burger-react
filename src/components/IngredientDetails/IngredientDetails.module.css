@@ -1,0 +1,42 @@
+.details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px 60px;
+}
+
+.image {
+    width: 480px;
+    height: 240px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.name {
+    margin-top: 16px;
+    margin-bottom: 32px;
+}
+
+.nutrition {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 520px;
+}
+
+.nutritionItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.nutritionValue {
+    color: #8585AD;
+}
+
+.nutritionLabel {
+    color: #8585AD;
+}

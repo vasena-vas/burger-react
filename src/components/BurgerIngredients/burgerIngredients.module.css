@@ -1,0 +1,35 @@
+.section{
+    max-width: 600px;
+    padding: 20px;
+}
+.container{
+    max-height: 600px;
+    overflow-y: auto;
+}
+.ing_con{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.card{
+    position: relative;
+    width: 272px;
+    height: 208px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+.title{
+    text-align: center;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
